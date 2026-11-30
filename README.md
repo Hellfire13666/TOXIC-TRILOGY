@@ -17,19 +17,22 @@
 
 ---
 
-## 🚀 BEGINNER BUILD // START HERE
+## ☣️ GUEST LAUNCH ZONE // START HERE
 
-No ZIP, Python, or administrator access needed for this browser project.
+[![DOWNLOAD HTML](https://img.shields.io/badge/DOWNLOAD_HTML-NO_ZIP-a8ff42?style=for-the-badge)](https://github.com/Hellfire13666/TOXIC-TRILOGY/raw/refs/heads/main/TOXIC-TRILOGY-GUEST.html)
+[![VIEW GUEST FILE](https://img.shields.io/badge/GUEST_FILE-HTML-72dcff?style=for-the-badge)](./TOXIC-TRILOGY-GUEST.html)
 
-**One-paste source download (Linux / macOS / Git Bash):**
+**Beginner:** Click DOWNLOAD HTML, save the file, then open it with Firefox. No Python, ZIP, or administrator access required.
+
+### 🔴 FIREFOX // ONE-PASTE LAUNCH (Linux)
+
+Requires curl and Firefox. Downloads the guest HTML into the current directory and opens it after a successful download.
 
 ```bash
-git clone https://github.com/Hellfire13666/TOXIC-TRILOGY.git
+curl -fL https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY/main/TOXIC-TRILOGY-GUEST.html -o TOXIC-TRILOGY-GUEST.html && firefox ./TOXIC-TRILOGY-GUEST.html
 ```
 
-Requires Git. This downloads the current repository into a new `TOXIC-TRILOGY` folder. It does not install or run a program.
-
-**Browser edition status:** the interactive HTML has not yet been published to this repository. The current download contains documentation and artwork. Read the playground examples below to get started with public educational research.
+**Included:** educational reference links, local vocabulary analysis, and public book and scholarly reference links. This is a lightweight guest build, not the original full Discovery Deck. GitHub's file viewer shows source; download and open the HTML to use it.
 
 ---
 
