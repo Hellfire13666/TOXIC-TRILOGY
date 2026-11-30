@@ -17,6 +17,22 @@
 
 ---
 
+## 🚀 BEGINNER BUILD // START HERE
+
+No ZIP, Python, or administrator access needed for this browser project.
+
+**One-paste source download (Linux / macOS / Git Bash):**
+
+```bash
+git clone https://github.com/Hellfire13666/TOXIC-TRILOGY.git
+```
+
+Requires Git. This downloads the current repository into a new `TOXIC-TRILOGY` folder. It does not install or run a program.
+
+**Browser edition status:** the interactive HTML has not yet been published to this repository. The current download contains documentation and artwork. Read the playground examples below to get started with public educational research.
+
+---
+
 ## 🎮 ENTER THE CHAOS ARCADE
 
 A three-part browser research project with its own radioactive visual universe. Follow a word into a new subject, connect ideas across disciplines, and turn scattered public references into something worth reading.
