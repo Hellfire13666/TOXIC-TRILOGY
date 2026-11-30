@@ -17,22 +17,24 @@
 
 ---
 
-## ☣️ GUEST LAUNCH ZONE // START HERE
+## ☣️ GUEST LAUNCH ZONE // SCHOOL & PUBLIC EDITION
 
-[![DOWNLOAD HTML](https://img.shields.io/badge/DOWNLOAD_HTML-NO_ZIP-a8ff42?style=for-the-badge)](https://github.com/Hellfire13666/TOXIC-TRILOGY/raw/refs/heads/main/TOXIC-TRILOGY-GUEST.html)
-[![VIEW GUEST FILE](https://img.shields.io/badge/GUEST_FILE-HTML-72dcff?style=for-the-badge)](./TOXIC-TRILOGY-GUEST.html)
+[![ENTER CHAOS ARCADE - DOWNLOAD HTML](https://img.shields.io/badge/ENTER_CHAOS_ARCADE-DOWNLOAD_HTML-a8ff42?style=for-the-badge)](https://github.com/Hellfire13666/TOXIC-TRILOGY/raw/refs/heads/main/TOXIC-TRILOGY-DISCOVERY.html)
+[![VIEW HTML SOURCE](https://img.shields.io/badge/VIEW_HTML-SOURCE-72dcff?style=for-the-badge)](./TOXIC-TRILOGY-DISCOVERY.html)
 
-**Beginner:** Click DOWNLOAD HTML, save the file, then open it with Firefox. No Python, ZIP, or administrator access required.
+**Beginners:** Click the green button, save the HTML file, and open it with Firefox. All three original rooms, 20 playgrounds, artwork and Discovery Deck are included. No ZIP, Python, Git, or administrator access required.
 
-### 🔴 FIREFOX // ONE-PASTE LAUNCH (Linux)
+### 🩸 FIREFOX // ONE-PASTE LAUNCH (Linux)
 
-Requires curl and Firefox. Downloads the guest HTML into the current directory and opens it after a successful download.
+Requires curl and Firefox. Downloads the HTML into the current folder and opens it.
 
 ```bash
-curl -fL https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY/main/TOXIC-TRILOGY-GUEST.html -o TOXIC-TRILOGY-GUEST.html && firefox ./TOXIC-TRILOGY-GUEST.html
+curl -fL https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY/main/TOXIC-TRILOGY-DISCOVERY.html -o TOXIC-TRILOGY-DISCOVERY.html && firefox ./TOXIC-TRILOGY-DISCOVERY.html
 ```
 
-**Included:** educational reference links, local vocabulary analysis, and public book and scholarly reference links. This is a lightweight guest build, not the original full Discovery Deck. GitHub's file viewer shows source; download and open the HTML to use it.
+### 🧬 Public research & privacy
+
+Searches use third-party educational reference services. Do not submit personal or confidential information. External results are not school-curated; check sources and follow school rules. No automatic research-session saving; findings can be explicitly exported. The guest edition includes HTTPS result-link filtering, omitted fetch credentials, and a no-referrer policy. These safeguards are not a guarantee of age-appropriate content.
 
 ---
 
