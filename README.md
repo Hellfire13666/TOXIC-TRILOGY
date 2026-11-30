@@ -33,7 +33,9 @@ Requires curl and Firefox. Downloads the HTML into the current folder and opens 
 curl -fL https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY/main/TOXIC-TRILOGY-DISCOVERY.html -o TOXIC-TRILOGY-DISCOVERY.html && firefox ./TOXIC-TRILOGY-DISCOVERY.html
 ```
 
-### 📦 LOCAL SETUP // BEGINNER GUIDE
+### 📦 DOWNLOAD OPTIONS // BEGINNER BUILD
+
+[![DOWNLOAD REPOSITORY ZIP](https://img.shields.io/badge/DOWNLOAD_REPOSITORY-ZIP-ff5268?style=for-the-badge)](https://github.com/Hellfire13666/TOXIC-TRILOGY/archive/refs/heads/main.zip)
 
 | Option | Requirements |
 |---|---|
@@ -139,6 +141,28 @@ Follow the evidence, check original sources, and build your own understanding. P
 
 **☣️ Sample mission:** Pick a topic in DORKREIGN, explore its vocabulary in TOXICSTING, then follow related public references in DEADWIRE. These are example inputs for the named research modes, not guaranteed results.
 
+## 🎮⚡ PLAYGROUND RECIPES // TRY THESE SIGNALS
+
+| Module | Example input | What to explore |
+|---|---|---|
+| 💚 Toxic Index | `volcanic glass` | Compare public educational references |
+| 🎯 Phrase Hunter | `the digital renaissance` | Explore alternative phrasing |
+| 🌌 Word Universe | `bioluminescence` | Discover related concepts |
+| 🧪 Meaning Mutation | `signal` | Compare meanings in science and language |
+| 📊 Word Frequency | `Stars shine. Stars evolve.` | Examine repeated words in your own text |
+| 🌍 Language Portal | `good morning` | Explore translations |
+| 🧬 Text DNA | `Curiosity drives discovery.` | Examine text structure |
+| 📡 Signal Radar | `deep sea vents` | Explore public topic references |
+| 🗃️ Archive Hunter | `history of radio astronomy` | Find historical material |
+| 📰 News Pulse | `renewable energy` | Compare published reporting |
+| 📚 Deep Reader | `ocean ecosystems` | Follow reference material |
+| 💥 Source Collision | `solar storms` | Compare independent sources |
+| 📈 Trend Reactor | `Aurora borealis` | Explore public interest over time |
+| 🎲 Chaos Roll | Random topic | Discover something unexpected |
+| 🕸️ Connection Matrix | `hydrothermal vents` | Connect books, articles and research concepts |
+
+**☣️ Pick a signal. Feed your curiosity. Follow the ripple.**
+
 ## 🚀 FIRST TIME HERE?
 
 1. Choose a subject you are curious about.
@@ -156,7 +180,7 @@ Follow the evidence, check original sources, and build your own understanding. P
 - 🎮💚 Three unique environments, one powerful cockpit.
 - ☣️🧪 Powered by curiosity, creativity and GlitchByte energy.
 
-**⚡ Don't just search. Discover something unexpected. 🧬**
+**⚠️ Don't just search. Discover something unexpected. 🧬** 
 
 ## 🛠️ HELP DESK
 
