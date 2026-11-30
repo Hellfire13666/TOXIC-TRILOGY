@@ -74,6 +74,28 @@ One subject. Multiple perspectives.
 
 Follow the evidence, check original sources, and build your own understanding. Popularity is not proof; a search result is not a verified fact.
 
+## 🎮⚡ PLAYGROUND RECIPES // TRY THESE SEARCHES
+
+| Mode | Example input | What to look for |
+|---|---|---|
+| 💚 Toxic Index | `volcanic glass` | Public educational resources |
+| 🎯 Phrase Hunter | `light at the edge of space` | Related phrases and wording |
+| 🌌 Word Universe | `bioluminescence` | Associated vocabulary |
+| 🧪 Meaning Mutation | `spectrum` | Different meanings |
+| 📊 Word Frequency | `ocean ocean light coral` | Repeated words in sample text |
+| 🌍 Language Portal | `good morning` | Translation and language exploration |
+| 🧬 Text DNA | `The ocean glows after dark.` | Text patterns |
+| 📡 Signal Radar | `solar storms` | Public reference sources |
+| 🗃️ Archive Hunter | `history of radio astronomy` | Published historical material |
+| 📰 News Pulse | `space telescopes` | Published reporting |
+| 📚 Deep Reader | `deep sea vents` | Extended background reading |
+| 💥 Source Collision | `renewable energy` | Different public perspectives |
+| 📈 Trend Reactor | `Aurora` | Changes in public interest |
+| 🎲 Chaos Roll | Random topic | An unexpected subject |
+| 🕸️ Connection Matrix | `deep sea vents` | Related concepts and publications |
+
+**☣️ Sample mission:** Pick a topic in DORKREIGN, explore its vocabulary in TOXICSTING, then follow related public references in DEADWIRE. These are example inputs for the named research modes, not guaranteed results.
+
 ## 🚀 FIRST TIME HERE?
 
 1. Choose a subject you are curious about.
