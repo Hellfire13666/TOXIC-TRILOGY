@@ -11,9 +11,7 @@
 
 </div>
 
-> 👁️ **SIGNAL WATCH** | 📡 Telemetry awaiting connection  
-> Aggregate page signals: **OFFLINE**  
-> No fabricated counts. No individual visitor tracking.
+![SIGNAL WATCH](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FHellfire13666%2FTOXIC-TRILOGY&label=SIGNAL%20WATCH&icon=eye&color=%23A8FF00&style=flat)
 
 ---
 
@@ -72,9 +70,9 @@ One subject. Multiple perspectives.
 
 Follow the evidence, check original sources, and build your own understanding. Popularity is not proof; a search result is not a verified fact.
 
-## 👁️ SIGNAL WATCH // VISITOR TELEMETRY
+## 👁️ SIGNAL WATCH
 
-The planned corner display pairs a neon radar indicator with an aggregate page-view counter. A shared live number requires a counting service; none is connected yet. Repository views can be reviewed by the owner through GitHub Insights → Traffic when available. Page views are not unique visitors or live audience counts.
+The badge at the top counts requests to the visitor badge service, not unique people. GitHub image caching may affect totals. The external service processes badge requests.
 
 ## 🚀 FIRST TIME HERE?
 
@@ -106,7 +104,7 @@ If a public source is unavailable, try its official website. Check your spelling
 📖 Documentation: **LIVE**  
 🎮 Public application: **PENDING**  
 🎨 Approved artwork and emblem: **PENDING UPLOAD**  
-👁️ Shared visitor counter: **NOT CONNECTED**
+👁️ README visitor badge: **ADDED**
 
 ---
 
