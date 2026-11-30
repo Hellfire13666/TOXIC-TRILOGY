@@ -1,60 +1,121 @@
-# ☣️ TOXIC TRILOGY
-### THREE SIGNALS • ONE COCKPIT
+<div align="center">
 
-**GlitchByte // Chromatic Sweet Spot**
+# ☣️ T O X I C  T R I L O G Y ☣️
+### 💚 THREE SIGNALS • ONE COCKPIT ❤️
 
-A neon-soaked concept for a browser-based public knowledge research arcade. Three visual identities, one interface, and a focus on curiosity, source literacy and responsible discovery.
+**GLITCHBYTE // CHROMATIC SWEET SPOT**
 
-## 🧬 Meet the trilogy
+🟢 RADIOACTIVE REIGN · 🧊 FROST VENOM · 🩸 CRIMSON OBSERVATORY
 
-| Signal | Identity | Research focus |
-| --- | --- | --- |
-| 💚 DORKREIGN | Radioactive Reign | Public topic discovery and finding openly published reference material |
-| 🧊 TOXICSTING | Frost Venom Observatory | Language, vocabulary, terminology and exploring ideas |
-| 🩸 DEADWIRE | Crimson Observatory | Public knowledge, historical context, articles and research relationships |
+**⚡ SEARCH • DISCOVER • CONNECT • REPEAT**
 
-## 🚦 Release status
+</div>
 
-The documentation is the first public milestone. The browser application, approved artwork and desktop emblem are not yet published here. This repository does not currently provide a live research engine or visitor counter.
+> 👁️ **SIGNAL WATCH** | 📡 Telemetry awaiting connection  
+> Aggregate page signals: **OFFLINE**  
+> No fabricated counts. No individual visitor tracking.
 
-## 📚 Research playground guide
+---
 
-Try these topics with ordinary public reference resources:
+## 🎮 ENTER THE CHAOS ARCADE
 
-- **Deep sea vents:** Start with an encyclopedia, compare scientific publications, then check the dates of the sources.
-- **Word universe:** Explore the meanings and origins of a word such as *luminescence*.
-- **Historical context:** Compare public accounts of the history of radio astronomy.
-- **Connection mapping:** Organize related concepts, authors and publications into a source map.
-- **Trend exploration:** Compare publicly documented interest in renewable energy over time. Popularity is not proof of accuracy.
+A three-part browser research project with its own radioactive visual universe. Follow a word into a new subject, connect ideas across disciplines, and turn scattered public references into something worth reading.
 
-### Reading the signals
+The public application and artwork are awaiting publication. The guide below describes the intended public knowledge features, not a claim that these are already live on GitHub.
 
-Open original sources, check their authorship and publication dates, distinguish claims from evidence, and verify important information against independent sources. Search results are leads, not conclusions.
+## 💚 01 // DORKREIGN
+### ☢️ RADIOACTIVE REIGN • TOXIC INDEX
 
-## 👁 SIGNAL WATCH
+Explore openly published educational and reference material through topic and phrase searches. Start with a subject, refine the wording and compare relevant public sources.
 
-Planned visual identity: a compact neon radar and aggregate page-view display. A genuine shared count requires a suitable counting service. No live count is currently provided. Page views are not unique visitors or a live audience measurement.
+🔎 **Try:** volcanic glass, the history of cryptography, public astronomy datasets.
 
-## 🛡 Mandatory safety and privacy
+## 🧊 02 // TOXICSTING
+### 🧬 FROST VENOM OBSERVATORY • VENOM SIGNAL
 
-- Use public, lawfully available information and respect source terms.
-- Never seek or collect credentials, private records or information intended to remain confidential.
-- Do not probe or test systems without appropriate authorization.
-- No personal machine identifiers, private paths, secrets or research records in releases.
-- No hidden tracking, fingerprinting or automatic storage of research sessions in the planned application.
-- Public providers may log requests according to their own privacy policies.
-- Verify important information before sharing it.
+Turn language into a playground. Explore words, phrases, meanings, related concepts, frequency and translations.
 
-## 🧹 Clean repository policy
+| Playground | What to explore |
+|---|---|
+| 🎯 Phrase Hunter | Phrases and alternative wording |
+| 🌌 Word Universe | Related vocabulary and concepts |
+| 🧪 Meaning Mutation | Multiple meanings and interpretations |
+| 📊 Word Frequency | Patterns in word usage |
+| 🌍 Language Portal | Language and translation |
+| 🧬 Text DNA | Examine text supplied by the reader |
 
-Keep only the approved release assets and useful documentation. No duplicate builds, backup archives, temporary tests, private data or unnecessary dependencies.
+**Try:** luminescence, entropy, bioluminescence, or a paragraph you wrote yourself.
 
-## 🛠 Troubleshooting and accessibility
+## 🩸 03 // DEADWIRE
+### 📡 CRIMSON OBSERVATORY • DISCOVERY DECK
 
-When the application is published, use a modern browser. If an external source is unavailable, try its official website directly. Avoid assuming that a failed request means a source has no information. Keep text readable and respect reduced-motion preferences.
+Follow a subject through public knowledge sources and discover how ideas intersect.
 
-## 💚 Credits
+| Playground | Research purpose |
+|---|---|
+| 📡 Signal Radar | Discover public information on a topic |
+| 🗃️ Archive Hunter | Explore published historical material |
+| 📰 News Pulse | Read and compare published reporting |
+| 📚 Deep Reader | Explore reference material in more depth |
+| 💥 Source Collision | Compare independent public sources |
+| 📈 Trend Reactor | Explore changes in public interest |
+| 🎲 Chaos Roll | Discover an unexpected research topic |
+| 🕸️ Connection Matrix | Map relationships between concepts and publications |
 
-GlitchByte / Hellfire13666
+**Try:** deep sea vents, solar storms, ancient writing systems, radio astronomy.
 
-**Curiosity is the code. Creativity is the virus. Knowledge is the payload.**
+## 🕸️ RIPPLE EFFECT
+
+One subject. Multiple perspectives.
+
+**🌊 Deep sea vents → 📖 Encyclopedia → 🔗 Related concepts → 📚 Books → 🔬 Research papers**
+
+Follow the evidence, check original sources, and build your own understanding. Popularity is not proof; a search result is not a verified fact.
+
+## 👁️ SIGNAL WATCH // VISITOR TELEMETRY
+
+The planned corner display pairs a neon radar indicator with an aggregate page-view counter. A shared live number requires a counting service; none is connected yet. Repository views can be reviewed by the owner through GitHub Insights → Traffic when available. Page views are not unique visitors or live audience counts.
+
+## 🚀 FIRST TIME HERE?
+
+1. Choose a subject you are curious about.
+2. Explore related language and public references.
+3. Read the original material and compare sources.
+4. Verify dates, authors and evidence before sharing.
+
+## 🛡️ THE GLITCHBYTE SAFETY CODE
+
+- 🌐 Public, lawfully available information only.
+- 🔐 No credentials, confidential records or private information collection.
+- 🚫 No unauthorized probing or testing.
+- 🧼 No secrets, private machine paths, personal identifiers or research histories in releases.
+- 👁️ No hidden tracking or visitor fingerprinting.
+- 💾 No automatic research-session saving in the planned application.
+- 📜 Respect provider terms and privacy policies.
+
+## 🧹 NO FILE PIT
+
+Only necessary release assets and documentation. No obsolete builds, backups, temporary tests or duplicate archives.
+
+## 🛠️ HELP DESK
+
+If a public source is unavailable, try its official website. Check your spelling, broaden the topic, and compare another reference. A failed request does not mean information doesn't exist.
+
+## ⚡ RELEASE SIGNAL
+
+📖 Documentation: **LIVE**  
+🎮 Public application: **PENDING**  
+🎨 Approved artwork and emblem: **PENDING UPLOAD**  
+👁️ Shared visitor counter: **NOT CONNECTED**
+
+---
+
+<div align="center">
+
+**GLITCHBYTE // HELLFIRE13666**
+
+🧬 Curiosity is the code. Creativity is the virus. Knowledge is the payload.
+
+**☣️ STAY CURIOUS • STAY GLITCHED ☣️**
+
+</div>
