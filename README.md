@@ -81,15 +81,17 @@ The badge at the top counts requests to the visitor badge service, not unique pe
 3. Read the original material and compare sources.
 4. Verify dates, authors and evidence before sharing.
 
-## 🛡️ THE GLITCHBYTE SAFETY CODE
+## 🧬☣️ BUILT FOR THE CURIOUS
 
-- 🌐 Public, lawfully available information only.
-- 🔐 No credentials, confidential records or private information collection.
-- 🚫 No unauthorized probing or testing.
-- 🧼 No secrets, private machine paths, personal identifiers or research histories in releases.
-- 👁️ No hidden tracking or visitor fingerprinting.
-- 💾 No automatic research-session saving in the planned application.
-- 📜 Respect provider terms and privacy policies.
+- 🔎⚡ Explore beyond ordinary search results.
+- 🌐📡 Discover new sources and perspectives.
+- 🕸️🔮 Connect scattered information.
+- ⚡🖥️ Lightweight browser-based experience.
+- 💾🧊 No automatic research-session saving in the planned application.
+- 🎮💚 Three unique environments, one powerful cockpit.
+- ☣️🧪 Powered by curiosity, creativity and GlitchByte energy.
+
+**⚠️ Don't just search. Discover something unexpected. 🧬** 
 
 ## 🧹 NO FILE PIT
 
