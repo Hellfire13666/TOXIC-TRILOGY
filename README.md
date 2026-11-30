@@ -19,8 +19,6 @@
 
 A three-part browser research project with its own radioactive visual universe. Follow a word into a new subject, connect ideas across disciplines, and turn scattered public references into something worth reading.
 
-The public application and artwork are awaiting publication. The guide below describes the intended public knowledge features, not a claim that these are already live on GitHub.
-
 ## 💚 01 // DORKREIGN
 ### ☢️ RADIOACTIVE REIGN • TOXIC INDEX
 
@@ -70,10 +68,6 @@ One subject. Multiple perspectives.
 
 Follow the evidence, check original sources, and build your own understanding. Popularity is not proof; a search result is not a verified fact.
 
-## 👁️ SIGNAL WATCH
-
-The badge at the top counts requests to the visitor badge service, not unique people. GitHub image caching may affect totals. The external service processes badge requests.
-
 ## 🚀 FIRST TIME HERE?
 
 1. Choose a subject you are curious about.
@@ -87,26 +81,15 @@ The badge at the top counts requests to the visitor badge service, not unique pe
 - 🌐📡 Discover new sources and perspectives.
 - 🕸️🔮 Connect scattered information.
 - ⚡🖥️ Lightweight browser-based experience.
-- 💾🧊 No automatic research-session saving in the planned application.
+- 💾🧊 Designed without automatic research-session saving.
 - 🎮💚 Three unique environments, one powerful cockpit.
 - ☣️🧪 Powered by curiosity, creativity and GlitchByte energy.
 
 **⚠️ Don't just search. Discover something unexpected. 🧬** 
 
-## 🧹 NO FILE PIT
-
-Only necessary release assets and documentation. No obsolete builds, backups, temporary tests or duplicate archives.
-
 ## 🛠️ HELP DESK
 
 If a public source is unavailable, try its official website. Check your spelling, broaden the topic, and compare another reference. A failed request does not mean information doesn't exist.
-
-## ⚡ RELEASE SIGNAL
-
-📖 Documentation: **LIVE**  
-🎮 Public application: **PENDING**  
-🎨 Approved artwork and emblem: **PENDING UPLOAD**  
-👁️ README visitor badge: **ADDED**
 
 ---
 
