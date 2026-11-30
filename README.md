@@ -19,12 +19,11 @@
 
 ## ☣️ GUEST LAUNCH ZONE // SCHOOL & PUBLIC EDITION
 
-[![DOWNLOAD ARCADE ZIP](https://img.shields.io/badge/DOWNLOAD_ARCADE-ZIP-a8ff42?style=for-the-badge)](https://github.com/Hellfire13666/TOXIC-TRILOGY/archive/refs/heads/main.zip)
+[![ENTER CHAOS ARCADE](https://img.shields.io/badge/ENTER_CHAOS_ARCADE-PLAY_ONLINE-a8ff42?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html)
 
-**Browser launch:** GitHub Pages must be enabled before a direct online arcade link can work. Raw HTML links display source code, not the running arcade.
-[![VIEW HTML SOURCE](https://img.shields.io/badge/VIEW_HTML-SOURCE-72dcff?style=for-the-badge)](./TOXIC-TRILOGY-DISCOVERY.html)
+[![DOWNLOAD ARCADE ZIP](https://img.shields.io/badge/DOWNLOAD_ARCADE-ZIP-72dcff?style=for-the-badge)](https://github.com/Hellfire13666/TOXIC-TRILOGY/archive/refs/heads/main.zip)
 
-**Beginners:** Click the green button, extract the ZIP, and open TOXIC-TRILOGY-DISCOVERY.html with Firefox. All three original rooms, 20 playgrounds, artwork and Discovery Deck are included. No ZIP, Python, Git, or administrator access required.
+Click the green button to open the hosted arcade. No installation required. For offline setup, download and extract the ZIP and open the HTML in Firefox. Online research providers still require internet access.
 
 ### 🩸 FIREFOX // ONE-PASTE LAUNCH (Linux)
 
