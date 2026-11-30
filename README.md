@@ -3,6 +3,8 @@
 # ☣️ T O X I C  T R I L O G Y ☣️
 ### 💚 THREE SIGNALS • ONE COCKPIT ❤️
 
+![Toxic Trilogy neon signal array](./TOXIC-TRILOGY-art.svg)
+
 **GLITCHBYTE // CHROMATIC SWEET SPOT**
 
 🟢 RADIOACTIVE REIGN · 🧊 FROST VENOM · 🩸 CRIMSON OBSERVATORY
