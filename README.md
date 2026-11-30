@@ -32,6 +32,31 @@ Requires curl and Firefox. Downloads the HTML into the current folder and opens 
 curl -fL https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY/main/TOXIC-TRILOGY-DISCOVERY.html -o TOXIC-TRILOGY-DISCOVERY.html && firefox ./TOXIC-TRILOGY-DISCOVERY.html
 ```
 
+### 📦 DOWNLOAD OPTIONS // BEGINNER BUILD
+
+[![DOWNLOAD REPOSITORY ZIP](https://img.shields.io/badge/DOWNLOAD_REPOSITORY-ZIP-ff5268?style=for-the-badge)](https://github.com/Hellfire13666/TOXIC-TRILOGY/archive/refs/heads/main.zip)
+
+| Option | Requirements |
+|---|---|
+| Single HTML | Firefox or another modern browser |
+| Repository ZIP | Extract the archive and open the HTML |
+| Git clone | Git |
+| Python local preview | Python 3 and a browser |
+
+**Git download (no ZIP):**
+
+```bash
+git clone https://github.com/Hellfire13666/TOXIC-TRILOGY.git
+```
+
+**Python local preview:** Create a separate folder containing only the downloaded HTML. Open a terminal in that folder and run:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [http://127.0.0.1:8000/TOXIC-TRILOGY-DISCOVERY.html](http://127.0.0.1:8000/TOXIC-TRILOGY-DISCOVERY.html) in Firefox. This address works on your own computer while the preview server is running, without showing your personal filesystem path. Press Ctrl+C in the terminal to stop it. No pip packages or administrator access needed. Python serves the HTML; it is not a separate search engine.
+
 ### 🧬 Public research & privacy
 
 Searches use third-party educational reference services. Do not submit personal or confidential information. External results are not school-curated; check sources and follow school rules. No automatic research-session saving; findings can be explicitly exported. The guest edition includes HTTPS result-link filtering, omitted fetch credentials, and a no-referrer policy. These safeguards are not a guarantee of age-appropriate content.
