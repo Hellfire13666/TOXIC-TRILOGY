@@ -5,8 +5,6 @@
 
 <img src="./Toxic%20Trilogy_%20Neon%20Hacker%20Control%20Room.png" alt="TOXIC TRILOGY official artwork" width="100%">
 
-<img src="./TOXIC-TRILOGY-icon.png" alt="Official gas-mask emblem" width="140">
-
 **GLITCHBYTE // CHROMATIC SWEET SPOT**
 
 🟢 RADIOACTIVE REIGN · 🧊 FROST VENOM · 🩸 CRIMSON OBSERVATORY
