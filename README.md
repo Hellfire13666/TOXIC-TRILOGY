@@ -3,7 +3,9 @@
 # ☣️ T O X I C  T R I L O G Y ☣️
 ### 💚 THREE SIGNALS • ONE COCKPIT ❤️
 
-![Toxic Trilogy neon signal array](./TOXIC-TRILOGY-art.svg)
+<img src="./Toxic%20Trilogy_%20Neon%20Hacker%20Control%20Room.png" alt="TOXIC TRILOGY official artwork" width="100%">
+
+<img src="./TOXIC-TRILOGY-icon.png" alt="Official gas-mask emblem" width="140">
 
 **GLITCHBYTE // CHROMATIC SWEET SPOT**
 
@@ -61,6 +63,8 @@ Follow a subject through public knowledge sources and discover how ideas interse
 | 🕸️ Connection Matrix | Map relationships between concepts and publications |
 
 **Try:** deep sea vents, solar storms, ancient writing systems, radio astronomy.
+
+![Toxic Trilogy cyberpunk dashboard artwork](./Toxic%20Trilogy%20Cyberpunk%20Dashboard.png)
 
 ## 🕸️ RIPPLE EFFECT
 
